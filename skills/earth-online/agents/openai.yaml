@@ -1,4 +1,4 @@
 interface:
-  display_name: "Earth Online · 创建你的角色"
-  short_description: "先问出生资料与 MBTI，再用 RPG 解读你本人，最后由你选择赛季"
-  default_prompt: "启动 $earth-online，先问我建角需要的资料，等我回答后只解读我本人。我看完角色卡再决定要不要看版本。"
+  display_name: "Earth Online · 人生游戏攻略"
+  short_description: "先创建角色，查看属性条、五行循环、技能树和星盘地图，再选年度赛季"
+  default_prompt: "启动 $earth-online，先问我建角资料。等我回答后，按九节模板完整生成人生游戏攻略，含数值属性条、技能联动和教学关。实际年份等我选。"
