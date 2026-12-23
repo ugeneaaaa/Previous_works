@@ -1,4 +1,4 @@
 interface:
-  display_name: "Earth Online · 人生版本前瞻"
-  short_description: "用开放世界 RPG 讲懂八字、星盘与 MBTI，查看角色面板和赛季攻略"
-  default_prompt: "用 $earth-online 给我做一份明年的版本前瞻，讲讲跟今年相比有哪些变化、主线任务和隐藏成本。"
+  display_name: "Earth Online · 创建你的角色"
+  short_description: "先问出生资料与 MBTI，再用 RPG 解读你本人，最后由你选择赛季"
+  default_prompt: "启动 $earth-online，先问我建角需要的资料，等我回答后只解读我本人。我看完角色卡再决定要不要看版本。"
